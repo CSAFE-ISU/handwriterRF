@@ -109,7 +109,7 @@ compare_documents <- function(sample1,
   profiles <- handwriter::get_writer_profiles(
     input_dir = file.path(params$project_dir, "docs"),
     measure = "rates",
-    template = templateK40,
+    template = handwriterRF::templateK40,
     num_cores = 1,
     output_dir = params$project_dir)
 
